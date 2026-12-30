@@ -1,0 +1,244 @@
+***Kiselev's geometry book planimetry***
+
+- [ ] The straight line
+    - [x] Angles
+    - [x] Perpendicular lines
+    - [x] Mathematical propositions
+    - [x] Polygons and triangles
+    - [x] Isosceles triangles and symmetry
+    - [x] Congruence tests for triangles
+    - [x] Inequalities in triangles
+    - [ ] Right triangles
+    - [ ] Segment and angle bisectors
+    - [ ] Basic construction problems
+    - [ ] Parallel lines
+    - [ ] The angle sum of a polygon
+    - [ ] Parallelograms and trapezoids
+    - [ ] Methods of construction and symmetries
+- [ ] The circle
+    - [ ] Circles and chords
+    - [ ] Relative positions of a line and a circle
+    - [ ] Relative positions of two circles
+    - [ ] Inscribed and some other angles
+    - [ ] Construction problems
+    - [ ] Inscribed and circumscribed polygons
+    - [ ] Four concurrency points in a triangle
+- [ ]  Similarity
+    - [ ] Mensuration
+    - [ ] Similarity of triangles
+    - [ ] Similarity of polygons
+    - [ ] Proportionality theorems
+    - [ ] Homothety
+    - [ ] Geometric mean
+    - [ ] Trigonometric functions
+    - [ ] Applications of algebra to geometry
+    - [ ] Coordinates
+- [ ]  Regular polygons & circumference
+    - [ ] Regular polygons
+    - [ ] Limits
+    - [ ] Circumference and arc length
+- [ ]  Areas
+    - [ ] Areas of polygons
+    - [ ] Several formulas for areas of triangles
+    - [ ] Areas of similar figures
+    - [ ] Areas of disks and sectors
+    - [ ] The Pythagorean theorem revisited
+
+***Kiselev's geometry book stereometry***
+
+- [ ]  Lines and planes
+    - [ ] Drawing a plane
+    - [ ] Parallel lines and planes
+    - [ ] Perpendiculars and slants
+    - [ ] Dihedral and some other angles
+    - [ ] Polyhedral angles
+- [ ] Polyhedra
+    - [ ] Parallelepipeds and pyramids
+    - [ ] Volumes of prisms and pyramids
+    - [ ] Similarity of polyhedra
+    - [ ] Symmetries of space figures
+    - [ ] Regular polyhedra
+- [ ] Round solids
+    - [ ] Cylinders and cones
+    - [ ] The ball
+- [ ] Vectors and foundations
+    - [ ] Algebraic operations with vectors
+    - [ ] Applications of vectors to geometry
+    - [ ] Foundations of geometry
+    - [ ] Introduction to non-Euclidean geometry
+    - [ ] Isometries
+
+***Analytic Geometry by V. A. llyin and E. G. Poznyak***
+
+- [ ] Chapter 1. Systems of Coordinates. The Simplest Problems of Analytic Geometry
+    - [ ] 1.1. Cartesian Coordinates on a Line
+        - [ ] Directed segments on an axis
+        - [ ] Linear operations on directed segments. The basic identity
+        - [ ] Cartesian coordinates on a straight line
+    - [ ] 1.2. Cartesian Coordinates on a Plane and in Space
+        - [ ] Cartesian coordinates on a plane
+        - [ ] Cartesian coordinates in space
+    - [ ] 1.3. The Simplest Problems of Analytic Geometry
+        - [ ] The concept of a directed segment in space. The projection of a directed segment onto an axis
+        - [ ] The distance between two points
+        - [ ] Division of a segment in a given ratio
+        - [ ] Barycentric coordinates
+    - [ ] 1.4. Polar, Cylindrical, and Spherical Coordinates
+        - [ ] Polar coordinates
+        - [ ] Cylindrical coordinates
+        - [ ] Spherical coordinates
+- [ ] Supplement to Chapter 1. Second- and Third-Order Determinants
+    - [ ] The concepts of a matrix and of a second-order determinant
+    - [ ] A system of two linear equations in two unknowns
+    - [ ] Third-order determinants
+    - [ ] Properties of determinants
+    - [ ] Algebraic adjuncts and minors
+    - [ ] A system of three linear equations in three unknowns with a nonzero determinant
+    - [ ] A homogeneous system of two linear equations in three unknowns
+    - [ ] A homogeneous system of three linear equations in three unknowns
+    - [ ] A nonhomogeneous system of three linear equations in three unknowns with a determinant equal to zero
+- [ ] Chapter 2. Vector Algebra
+    - [ ]  2.1. The Concept of a Vector and Linear Operations on Vectors
+        - [ ] The concept of a vector
+        - [ ] Linear operations on vectors
+        - [ ] The notion of a linear dependence of vectors
+        - [ ] Linear combinations of two vectors
+        - [ ] Linear combinations of three vectors
+        - [ ] Linear dependence of four vectors
+        - [ ] The concept of a basis. Affine coordinates
+        - [ ] Projection of a vector onto an axis and its properties
+        - [ ] The rectangular Cartesian system of coordinates as a special case of the affine system of coordinates
+    - [ ]  2.2. A Scalar Product of Two Vectors
+        - [ ] Definition of a scalar product
+        - [ ] Geometrical properties of a scalar product
+        - [ ] Algebraic properties of a scalar product
+        - [ ] Expressing a scalar product in Cartesian coordinates
+    - [ ]  2.3. Vector and Mixed Products of Vectors
+        - [ ] Right-handed and left-handed triads of vectors and systems of coordinates
+        - [ ] Definition of a vector product of two vectors
+        - [ ] Geometrical properties of a vector product
+        - [ ] A mixed product of three vectors
+        - [ ] Algebraic properties of a vector product
+        - [ ] Expressing a vector product in Cartesian coordinates
+        - [ ] Expressing a mixed product in Cartesian coordinates
+        - [ ] Double vector product
+- [ ] Chapter 3. Transformation of Rectangular Cartesian Coordinates on a Plane and in Space. Linear Transformations
+    - [ ]  3.1. Transformation of Rectangular Cartesian Coordinates on a Plane
+        - [ ] General formulas and properties
+    - [ ]  3.2. Transformation of Rectangular Cartesian Coordinates in Space
+        - [ ] General formulas for transformation
+        - [ ] Elucidation of geometrical meaning. Euler's angles
+    - [ ]  3.3. Linear Transformations
+        - [ ] The concept of a linear transformation of a plane
+        - [ ] The affine transformations of a plane
+        - [ ] The basic property of affine transformations of a plane
+        - [ ] The main invariant of the affine transformation of a plane
+        - [ ] Affine transformations of space
+        - [ ] Orthogonal transformations
+    - [ ]  3.4. Projective Transformations
+        - [ ] General concepts
+- [ ] Chapter 4. The Equation of a Curve on a Plane. The Equations of a Surface and a Curve in Space
+    - [ ]  4.1. The Equation of a Curve on a Plane
+        - [ ] The notion of the equation of a curve
+        - [ ] Parametric representation of a curve
+        - [ ] The equation of a curve in different coordinate systems
+        - [ ] Two kinds of problems connected with the analytic representation of a curve
+        - [ ] Classification of plane curves
+        - [ ] Intersection of two curves
+    - [ ]  4.2. The Equation of a Surface and the Equations of Curves in Space
+        - [ ] The notion of the equation of a surface
+        - [ ] Equations of a curve in space
+        - [ ] Cylindrical and conic surfaces
+        - [ ] Parametric equations of a curve and a surface in space
+        - [ ] Classification of surfaces
+        - [ ] Intersection of surfaces and curves in space
+        - [ ] Concluding remarks
+- [ ] Chapter 5. Linear Objects
+    - [ ]  5.1. Various Kinds of Equation of a Line on a Plane
+        - [ ] General equation of a line
+        - [ ] Incomplete equations of a line. An intercept equation of a line
+        - [ ] A canonical equation of a line
+        - [ ] Parametric equations of a line
+        - [ ] A straight line with a slope
+        - [ ] An angle between two lines. The conditions of parallelism and perpendicularity of two lines
+        - [ ] A normalized equation of a line. Deviation of a point from a line
+        - [ ] The equation of a pencil of lines
+    - [ ]  5.2. Some Problems Concerned with a Line on a Plane
+        - [ ] Finding the line passing through the given point $M_1 (x_1, y_1)$ and making a given angle $q$ with the given line $y = k_1x + b_1$
+        - [ ] Finding the bisectors of the angles formed by the given lines
+        - [ ] The conditions under which the given line meets the given segment $AB$
+        - [ ] Finding the positions of the given point $M$ and of the origin $O$ relative to the angles formed by two given lines
+        - [ ] The condition of intersection of three lines at one point
+        - [ ] Finding the line passing through the point of intersection of two given lines and satisfying one more condition
+    - [ ]  5.3. Various Kinds of Equations of a Plane
+        - [ ] General equation of a plane
+        - [ ] Incomplete equations of a plane. Intercept equation of a plane
+        - [ ] An angle between two planes. The conditions of parallelism and perpendicularity of planes
+        - [ ] The equation of a plane passing through three distinct points not lying on the same straight line
+        - [ ] A normalized equation of a plane. Deviation of a point from a plane
+        - [ ] Pencils and bundles of planes
+    - [ ] 5.4. A Straight Line in Space
+        - [ ]  Canonical equations of a line in space
+        - [ ]  Equations of a line passing through two distinct points $M_1 (x_1, y_1, z_1)$ and $M_2 (x_2, y_2, z_2)$
+        - [ ]  Parametric equations of a line in space
+        - [ ]  An angle between lines in space. The conditions of parallelism and perpendicularity of lines
+        - [ ]  The condition under which two lines belong to the same plane
+        - [ ]  An angle between a line and a plane. The conditions of parallelism and perpendicularity of a line and a plane
+        - [ ]  The conditions under which the line $\frac{x-x_1}{l} = \frac{y-y_1}{m} = \frac{z-z_1}{n}$ belongs to the plane $Ax + By + Cz + D = 0$
+        - [ ]  A bundle of lines
+    - [ ]  5.5. Some Problems on a Line and a Plane in Space
+        - [ ] The condition of intersection of three planes at one and only one point
+        - [ ] Finding the bisecting planes of a dihedral angle formed by two given planes
+        - [ ] The conditions under which a given plane intersects a given segment $AB$
+        - [ ] Determining the positions of two given points $A$ and $B$ relative to the dihedral angles formed by the given planes
+        - [ ] Equations of a line which passes through the given point $M_1 (x_1, y_1, z_1)$ and is perpendicular to the given plane $Ax + By + Cz + D = 0$
+        - [ ] The equation of a plane which passes through the given point $M_0 (x_0, y_0, z_0)$ and is parallel to the given plane $A_1x + B_1y + C_1z + D_1 = 0$
+        - [ ] The equation of a plane which passes through the given point $M_0 (x_0, y_0, z_0)$ and is perpendicular to the given line $\frac{x-x_1}{l} = \frac{y-y_1}{m} = \frac{z-z_1}{n}$
+        - [ ] The equation of a plane passing through the given line $\frac{x-x_1}{l} = \frac{y-y_1}{m} = \frac{z-z_1}{n}$ and through the given point $M_0 (x_0, y_0, z_0)$ not lying on that line
+        - [ ] The equation of a plane which passes through the given line $\frac{x-x_1}{l_1} = \frac{y-y_1}{m_1} = \frac{z-z_1}{n_1}$ and is parallel to another given line $\frac{x-x_2}{l_2} = \frac{y-y_2}{m_2} = \frac{z-z_2}{n_2}$
+        - [ ] The equation of a plane passing through the given line $L_1$ at right angles to the given plane $\pi$
+        - [ ] The equation of a perpendicular dropped from the given point $M_0$ to the given line $L_1$
+        - [ ] Finding the distance from the given point $M_0$ to the given line $L_1$
+        - [ ] Finding the common perpendicular to two skew lines $L_1$ and $L_2$
+        - [ ] Finding the shortest distance between two given skew lines $L_1$ and $L_2$
+- [ ] Chapter 6. Curves of the Second Order
+    - [ ]  6.1. Canonical Equations of an Ellipse, a Hyperbola, and a Parabola
+        - [ ] An ellipse
+        - [ ] A hyperbola
+        - [ ] A parabola
+    - [ ]  6.2. Investigating the Shape of an Ellipse, a Hyperbola, and a Parabola Using Their Canonical Equations
+        - [ ] Investigating the shape of an ellipse
+        - [ ] Investigating the shape of a hyperbola
+        - [ ] Investigating the shape of a parabola
+    - [ ]  6.3. Directrices of an Ellipse, a Hyperbola, and a Parabola
+        - [ ] An eccentricity of an ellipse and of a hyperbola
+        - [ ] Directrices of an ellipse and a hyperbola
+        - [ ] The definition of an ellipse and a hyperbola based on their property relative to directrices
+        - [ ] An ellipse, a hyperbola, and a parabola as conic sections
+        - [ ] Polar equations of an ellipse, a hyperbola, and a parabola
+    - [ ]  6.4. Tangents to an Ellipse, a Hyperbola, and a Parabola
+        - [ ] Equations of tangents to an ellipse, a hyperbola, and a parabola
+        - [ ] Optical properties of an ellipse, a hyperbola, and a parabola
+    - [ ]  6.5. Curves of the Second Order
+        - [ ] Transformation of the coefficients in the equation for a second-order curve when passing to a new Cartesian system of coordinates
+        - [ ] Invariants of the equation for a second-order curve. The notion of a type of a second-order curve
+        - [ ] The centre of a second-order curve
+        - [ ] A standard simplification of any equation of a second-order curve by a rotation of the axes
+        - [ ] Simplifying the equation for a central second-order curve of $(I_2 \neq 0)$. Classification of central curves
+        - [ ] Simplifying the equation of a curve of parabolic type $(I_2 = 0)$. Classification of curves of parabolic type
+        - [ ] Reducible second-order curves
+- [ ] Chapter 7. Surfaces of the Second Order
+    - [ ]  7.1. The Notion of a Second-Order Surface
+        - [ ] Transformation of coefficients in the equation of a second-order surface in transition to a new Cartesian system of coordinates
+        - [ ] Invariants of the equation of a second-order surface
+        - [ ] The centre of a second-order surface
+        - [ ] A standard simplification of any equation of a second-order surface by a rotation of the axes
+    - [ ]  7.2. Classification of Second-Order Surfaces
+        - [ ] Classification of central surfaces
+        - [ ] Classification of noncentral surfaces of the second order
+    - [ ]  7.3. Investigating the Shape of Second-Order Surfaces by Using Canonical Equations
+        - [ ] An ellipsoid
+        - [ ] Hyperboloids
+        - [ ] Paraboloids
+        - [ ] Cones and cylinders of the second order
+        - [ ] Rectilinear generatrices of second-order surfaces
